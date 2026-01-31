@@ -1,10 +1,11 @@
-$base = "$env:LOCALAPPDATA\web"
-$bin = "$base\bin"
+$base = Join-Path $env:LOCALAPPDATA "web"
+$bin  = Join-Path $base "bin"
 
-New-Item $bin -ItemType Directory -Force | Out-Null
+New-Item -ItemType Directory -Path $base -Force | Out-Null
+New-Item -ItemType Directory -Path $bin -Force | Out-Null
 
 Invoke-WebRequest `
-    -Uri "https://raw.githubusercontent.com/Bluescratch7545/website-preset/main/web.ps1" `
+    -Uri "https://raw.githubusercontent.com/Bluescratch7545/website-preset/master/web.ps1" `
     -OutFile "$bin/web.ps1"
 
 
