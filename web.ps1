@@ -1,7 +1,7 @@
 function web {
     param (
     [Parameter(Position=0, Mandatory=$true)]
-	[string]$Action = "info",
+	[string]$Action,
 
     [Parameter(Position=1)]
     [string]$PathOrName = ".",
