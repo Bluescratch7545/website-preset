@@ -1,5 +1,5 @@
 function web {
-    param(
+    param (
     [Parameter(Position=0, Mandatory=$true)]
 	[string]$Action = "info",
 
@@ -9,4 +9,14 @@ function web {
     [Parameter(Position=2)]
     [string]$Name
     )
+
+    switch ($Action) {
+        "info" { 
+            Write-Host "||INFO|| Do `"web new <path or name> [name] to create a new wesite!" -ForegroundColor Green
+            Write-Host "||INFO|| Note: <> means a required field and [] means an optional field" -ForegroundColor Green
+        }
+        Default {
+            
+        }
+    }
 }
