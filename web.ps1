@@ -16,7 +16,7 @@ function web {
             Write-Host "||INFO|| Note: <> means a required field and [] means an optional field" -ForegroundColor Green
         }
         Default {
-
+            Write-Host "||ERROR|| Do `"web info`" to get info"
         }
     }
 }
